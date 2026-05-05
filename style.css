@@ -1,0 +1,118 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo */
+body {
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: url('./images/Fundo.png') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 15px;
+}
+
+/* LOGO */
+.logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+/* Título */
+h1 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* Botões */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Botão */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  background: #d4af37;
+  color: #000;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+}
+
+.btn i {
+  font-size: 20px;
+}
+
+/* Idiomas */
+.language-selector {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.language-selector img {
+  width: 30px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.language-selector img:hover {
+  transform: scale(1.2);
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+}
+
+/* Animação de fade */
+.fade {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Clique nos botões */
+.btn {
+  transition:
+    transform 0.1s ease,
+    background 0.3s;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Efeito hover mais suave */
+.btn:hover {
+  transform: scale(1.03);
+}

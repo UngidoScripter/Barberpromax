@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbearia Pro Max</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Ícones -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Seletor de idioma -->
+    <div class="language-selector">
+      <img
+        src="https://flagcdn.com/w40/br.png"
+        onclick="changeLanguage('pt')"
+        title="Português"
+      />
+      <img
+        src="https://flagcdn.com/w40/us.png"
+        onclick="changeLanguage('en')"
+        title="English"
+      />
+      <img
+        src="https://flagcdn.com/w40/fr.png"
+        onclick="changeLanguage('fr')"
+        title="Français"
+      />
+      <img
+        src="https://flagcdn.com/w40/es.png"
+        onclick="changeLanguage('es')"
+        title="Español"
+      />
+      <img
+        src="https://flagcdn.com/w40/il.png"
+        onclick="changeLanguage('he')"
+        title="עברית"
+      />
+    </div>
+
+    <div class="container">
+      <!-- LOGO -->
+      <img src="./images/logo.png" class="logo" alt="Logo" />
+
+      <h1 id="title">Barbearia Pro Max</h1>
+
+      <div class="buttons">
+        <a
+          href="https://agendaservico.com/studiopromax"
+          target="_blank"
+          class="btn"
+        >
+          <i class="fa-solid fa-clock"></i>
+          <span id="agendamento">Agendamento</span>
+        </a>
+
+        <a
+          href="https://www.instagram.com/barber.pro.max/"
+          target="_blank"
+          class="btn"
+        >
+          <i class="fa-brands fa-instagram"></i>
+          <span id="instagram">Instagram</span>
+        </a>
+
+        <a
+          href="https://maps.app.goo.gl/Nd4cA3vZeFEZFDk89"
+          target="_blank"
+          class="btn"
+        >
+          <i class="fa-solid fa-star"></i>
+          <span id="avaliacao">Avalie-nos</span>
+        </a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
